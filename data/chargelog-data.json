@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-22T04:03:33.206Z",
+  "updatedAt": "2026-12-01T22:59:14.233Z",
   "sessions": [
     {
       "id": "hist-3",
@@ -761,6 +761,6 @@
   "settings": {
     "vehicleName": "BYD Seal Performance",
     "capacity": 82.5,
-    "homeRate": null
+    "homeRate": 18
   }
 }

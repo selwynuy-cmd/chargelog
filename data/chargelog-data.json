@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T22:59:37.777Z",
+  "updatedAt": "2026-12-12T04:48:54.123Z",
   "sessions": [
     {
       "id": "hist-3",
@@ -768,6 +768,22 @@
       "pctBefore": 10,
       "pctAfter": 100,
       "odometerKm": 4214,
+      "driveMode": "normal"
+    },
+    {
+      "id": "mxjxq73eepcw5",
+      "date": "2026-12-12",
+      "vehicle": "BYD Seal Performance",
+      "locationType": "evroac",
+      "note": "SEDA Hotel BGC",
+      "kwh": 31.76,
+      "estimated": false,
+      "approxDate": false,
+      "cost": 0,
+      "creditsUsed": 984.81,
+      "pctBefore": 33,
+      "pctAfter": 65,
+      "odometerKm": 4375,
       "driveMode": "normal"
     }
   ],

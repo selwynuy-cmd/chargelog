@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T04:48:54.123Z",
+  "updatedAt": "2026-12-13T03:26:33.615Z",
   "sessions": [
     {
       "id": "hist-3",
@@ -784,6 +784,22 @@
       "pctBefore": 33,
       "pctAfter": 65,
       "odometerKm": 4375,
+      "driveMode": "normal"
+    },
+    {
+      "id": "mxla85n217br6",
+      "date": "2026-12-13",
+      "vehicle": "BYD Seal Performance",
+      "locationType": "evroac",
+      "note": "Ayala 30th",
+      "kwh": 18.5,
+      "estimated": false,
+      "approxDate": false,
+      "cost": 0,
+      "creditsUsed": 559,
+      "pctBefore": 56,
+      "pctAfter": 76,
+      "odometerKm": 4399,
       "driveMode": "normal"
     }
   ],

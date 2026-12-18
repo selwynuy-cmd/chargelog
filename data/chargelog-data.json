@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T03:26:33.615Z",
+  "updatedAt": "2026-12-18T15:29:31.382Z",
   "sessions": [
     {
       "id": "hist-3",
@@ -800,6 +800,22 @@
       "pctBefore": 56,
       "pctAfter": 76,
       "odometerKm": 4399,
+      "driveMode": "normal"
+    },
+    {
+      "id": "mxt595h2kqc24",
+      "date": "2026-12-18",
+      "vehicle": "BYD Seal Performance",
+      "locationType": "home",
+      "note": "",
+      "kwh": 14,
+      "estimated": false,
+      "approxDate": false,
+      "cost": 252,
+      "creditsUsed": 0,
+      "pctBefore": 36,
+      "pctAfter": 51,
+      "odometerKm": 4509,
       "driveMode": "normal"
     }
   ],

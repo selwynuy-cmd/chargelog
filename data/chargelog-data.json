@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T15:29:31.382Z",
+  "updatedAt": "2026-12-30T15:07:01.868Z",
   "sessions": [
     {
       "id": "hist-3",
@@ -816,6 +816,22 @@
       "pctBefore": 36,
       "pctAfter": 51,
       "odometerKm": 4509,
+      "driveMode": "normal"
+    },
+    {
+      "id": "mya9qg6kqhytl",
+      "date": "2026-12-30",
+      "vehicle": "BYD Seal Performance",
+      "locationType": "evroac",
+      "note": "Ayala Manila Bay",
+      "kwh": 29.31,
+      "estimated": false,
+      "approxDate": false,
+      "cost": 0,
+      "creditsUsed": 908.8,
+      "pctBefore": 32,
+      "pctAfter": 64,
+      "odometerKm": 4569,
       "driveMode": "normal"
     }
   ],
